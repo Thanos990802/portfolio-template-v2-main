@@ -1,0 +1,30 @@
+{
+    "name": "Lavanya Mohanraj",
+    "logoType": {
+        "mobile": "LM",
+        "desktop": "Lavanya Mohanraj"
+    },
+    "mainPicture": "/assets/HP.webp",
+    "mainPictureJPG": "/assets/HP.jpeg",
+    "pronunciation": "/lavanya/",
+    "audioFile": "/assets/name-pro.mp3",
+    "cssVarPrefix": "hp",
+    "email": "LALUMOHAN619@GMAIL.COM",
+    "linkedin": "https://www.linkedin.com/in/lavanya-mohanaraj-663150258/",
+    "github": "https://github.com/LavanyaM619",
+    "resume": "https://www.linkedin.com/in/lavanya-mohanaraj-663150258/",
+    "socials": [
+        {
+            "type": "linkedin",
+            "link": "https://www.linkedin.com/in/lavanya-mohanaraj-663150258/"
+        },
+        {
+            "type": "github",
+            "link": "https://github.com/LavanyaM619"
+        },
+        {
+            "type": "mail",
+            "link": "mailto:LALUMOHAN619@GMAIL.COM"
+        }
+    ]
+}
